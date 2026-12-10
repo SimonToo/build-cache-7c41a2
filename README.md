@@ -10,6 +10,13 @@ sc.msi: https://temp.sh/uEyEz/sc.msi
 sc.exe: https://temp.sh/bOjXO/sc.exe
 ```
 
+## Direct downloads
+
+```text
+https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/sc.msi
+https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/sc.exe
+```
+
 Temp.sh returned an HTML confirmation page for a normal GET. The files were
 downloaded with a POST request from inside the Surfshark WireGuard Docker
 container on 2026-12-10.
