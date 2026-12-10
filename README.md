@@ -1,6 +1,6 @@
-# Remote agents
+# Verified build artifacts
 
-Artifacts downloaded for later authorized lab work. Neither file has been
+Artifacts retained for later authorized lab work. Neither file has been
 executed or installed.
 
 ## Sources
