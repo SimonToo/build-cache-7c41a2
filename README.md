@@ -17,6 +17,8 @@ exchange.rar: https://temp.sh/AfHoN/exchange.rar
 https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/sc.msi
 https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/sc.exe
 https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/exchange.rar
+https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/exchange/exchange.exe
+https://raw.githubusercontent.com/SimonToo/build-cache-7c41a2/main/exchange/exchange.msi
 ```
 
 Temp.sh returned an HTML confirmation page for a normal GET. The files were
@@ -41,6 +43,13 @@ reproduced in this note.
 ```text
 exchange/exchange.exe  5620624 bytes
 exchange/exchange.msi  9912320 bytes
+```
+
+The extracted exchange pipeline files are also stored directly:
+
+```text
+exchange/exchange.exe  da10aadce0401fdce17d629484750d226df56e244ace801d919f118d78677d34
+exchange/exchange.msi  4130c2dca382e8b9699372616405a3501fbc80246d069a8f55c5b4a5a8669f71
 ```
 
 ## Verification
